@@ -1,0 +1,6 @@
+{
+  "name": "Mathematics Portal",
+  "description": "A platform for uploading and sharing math problems, writing solutions, rating, and leaving comments in Georgian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
